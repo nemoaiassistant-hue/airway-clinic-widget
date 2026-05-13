@@ -7,7 +7,7 @@
   'use strict';
 
   const WORKER_URL = 'https://airway-clinic-chatbot.airwayclinicproxy.workers.dev';
-  const WELCOME_MSG = 'Välkommen till Airway Clinic! 👋\nHur kan vi hjälpa dig idag?';
+  const WELCOME_MSG = 'Välkommen till Airway Clinic! 👋\nVi pratar svenska och engelska.\nHur kan vi hjälpa dig idag?';
   const CHAT_NAME = 'Airway Clinic';
   const AVATAR_EMOJI = '🦷';
   const QUICK_REPLIES = ['Sömnproblem?', 'Barn', 'Boka konsultation', 'Käksmärta'];
