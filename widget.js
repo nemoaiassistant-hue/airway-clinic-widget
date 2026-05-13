@@ -10,7 +10,7 @@
   const WELCOME_MSG = 'Welcome to Airway Clinic! 👋\nWe speak English and Swedish.\nHow can we help you today?\n\nTap an option below or type your message.';
   const CHAT_NAME = 'Airway Clinic';
   const AVATAR_EMOJI = '🦷';
-  const QUICK_REPLIES = ['Sömnproblem?', 'Barn', 'Boka konsultation', 'Käksmärta'];
+  const QUICK_REPLIES = ['Sömnproblem?', 'Barn', 'Contact us', 'Käksmärta'];
 
   let chatOpen = false;
   let messages = [];
